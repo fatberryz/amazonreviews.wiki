@@ -1,4 +1,5 @@
 This module is part of my team's Final Year Project consisting of 3 main use cases. <br>
+--- Project Wiki Page [(link here)] (https://wiki.smu.edu.sg/ISProjectExperience/IS483_Team_wiki:_2020/21_T2_Janellah) <br>
 --- **Use Case 1:** Web Scraping of products listed on Amazon.com using a Graphical User Interface (GUI) [(link here)](https://github.com/MasqueCrow/webscrap-website) <br>
 --- **Use Case 2:** Identifying unnatural reviews [(link here)](https://github.com/delinhquent/unnatural-reviews-detector) <br>
 --- **Use Case 3:** Identifying product defects from reviews [(link here)](https://github.com/junronglau/product-defects-identification) <br>
